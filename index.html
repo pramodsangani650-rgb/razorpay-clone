@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Razorpay Clone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="output.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 font-mulish text-slate-900">
+  <div class="relative overflow-hidden bg-deepBlue">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(43,132,234,0.35),_transparent_38%),linear-gradient(120deg,_rgba(255,255,255,0.04),_transparent_45%)]"></div>
+
+    <header class="relative">
+      <nav class="mx-auto flex w-full max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
+        <a href="#" class="flex items-center gap-3 text-white">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/15">
+            <svg viewBox="0 0 48 48" class="h-6 w-6 fill-lightBlue" aria-hidden="true">
+              <path d="M28.4 8H14l-4 12.7h11.9c5.3 0 8.6 3.4 7.2 8.1-1.2 4.1-4.9 6.5-9.9 6.5h-5.4L10 40h13.5c9.7 0 16.7-4.8 18.8-12.8C45 16 38.8 8 28.4 8Z"/>
+            </svg>
+          </span>
+          <div>
+            <p class="text-lg font-extrabold tracking-wide">Razorpay</p>
+            <p class="text-xs text-slate-300">Payments Suite</p>
+          </div>
+        </a>
+
+        <div class="hidden items-center gap-8 text-sm font-semibold text-slate-200 lg:flex">
+          <a href="#payments" class="transition hover:text-white">Payments</a>
+          <a href="#banking" class="transition hover:text-white">Banking+</a>
+          <a href="#features" class="transition hover:text-white">Features</a>
+          <a href="#success" class="transition hover:text-white">Success Stories</a>
+          <a href="#pricing" class="transition hover:text-white">Pricing</a>
+        </div>
+
+        <div class="hidden items-center gap-4 lg:flex">
+          <button class="rounded-full border border-white/20 px-5 py-2 text-sm font-bold text-white transition hover:bg-white/10">
+            Log In
+          </button>
+          <button class="rounded-full bg-lightBlue px-5 py-2 text-sm font-bold text-white shadow-lg shadow-lightBlue/30 transition hover:bg-blue-400">
+            Sign Up
+          </button>
+        </div>
+      </nav>
+
+      <section class="relative mx-auto grid max-w-7xl gap-16 px-6 pb-24 pt-10 lg:grid-cols-[1.1fr_0.9fr] lg:px-10 lg:pb-32 lg:pt-20">
+        <div class="max-w-2xl">
+          <span class="inline-flex items-center rounded-full border border-lightBlue/30 bg-lightBlue/10 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.25em] text-sky-200">
+            Payments. Banking. Growth.
+          </span>
+          <h1 class="mt-8 text-5xl font-black leading-tight text-white md:text-6xl">
+            Power your business with a complete payments and banking platform
+          </h1>
+          <p class="mt-6 max-w-xl text-lg leading-8 text-slate-300">
+            Accept payments, automate payouts, manage payroll, and unlock working capital with a Razorpay-inspired experience built in Tailwind CSS.
+          </p>
+
+          <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+            <button class="rounded-full bg-lightBlue px-7 py-4 text-sm font-extrabold text-white shadow-xl shadow-lightBlue/35 transition hover:-translate-y-0.5 hover:bg-blue-400">
+              Start Now
+            </button>
+            <button class="rounded-full border border-white/15 bg-white/5 px-7 py-4 text-sm font-extrabold text-white backdrop-blur transition hover:bg-white/10">
+              View Demo
+            </button>
+          </div>
+
+          <div class="mt-12 grid gap-5 sm:grid-cols-3">
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-3xl font-black text-white">100+</p>
+              <p class="mt-2 text-sm text-slate-300">Payment methods enabled</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-3xl font-black text-white">24x7</p>
+              <p class="mt-2 text-sm text-slate-300">Monitoring and fraud protection</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-3xl font-black text-white">5L+</p>
+              <p class="mt-2 text-sm text-slate-300">Businesses onboarded</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -left-10 top-10 h-32 w-32 rounded-full bg-lightBlue/20 blur-3xl"></div>
+          <div class="relative rounded-[2rem] border border-white/10 bg-white/10 p-5 shadow-2xl shadow-black/30 backdrop-blur-xl">
+            <div class="rounded-[1.5rem] bg-white p-6 shadow-2xl">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-5">
+                <div>
+                  <p class="text-sm font-bold text-slate-500">Live Dashboard</p>
+                  <h2 class="mt-1 text-xl font-extrabold text-slate-900">Payment Overview</h2>
+                </div>
+                <span class="rounded-full bg-emerald-100 px-3 py-1 text-xs font-extrabold text-emerald-700">+18.4%</span>
+              </div>
+
+              <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                <div class="rounded-2xl bg-slate-950 p-5 text-white">
+                  <p class="text-xs font-bold uppercase tracking-[0.22em] text-slate-400">Today's Collections</p>
+                  <p class="mt-3 text-3xl font-black">Rs. 8.24L</p>
+                  <div class="mt-5 h-2 rounded-full bg-white/10">
+                    <div class="h-2 w-4/5 rounded-full bg-lightBlue"></div>
+                  </div>
+                </div>
+                <div class="rounded-2xl bg-sky-50 p-5">
+                  <p class="text-xs font-bold uppercase tracking-[0.22em] text-slate-500">Success Rate</p>
+                  <p class="mt-3 text-3xl font-black text-slate-900">97.6%</p>
+                  <p class="mt-3 text-sm font-semibold text-emerald-600">Stable across UPI, cards, wallets</p>
+                </div>
+              </div>
+
+              <div class="mt-6 rounded-3xl border border-slate-100 p-5">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="text-sm font-bold text-slate-500">Instant Settlements</p>
+                    <p class="mt-1 text-lg font-extrabold">Move funds in minutes</p>
+                  </div>
+                  <span class="rounded-full bg-lightBlue/10 px-3 py-1 text-xs font-extrabold text-lightBlue">ACTIVE</span>
+                </div>
+                <div class="mt-5 space-y-4">
+                  <div class="flex items-center justify-between rounded-2xl bg-slate-50 px-4 py-3">
+                    <span class="text-sm font-bold text-slate-600">UPI Intent</span>
+                    <span class="text-sm font-black text-slate-900">Rs. 1,84,200</span>
+                  </div>
+                  <div class="flex items-center justify-between rounded-2xl bg-slate-50 px-4 py-3">
+                    <span class="text-sm font-bold text-slate-600">Cards</span>
+                    <span class="text-sm font-black text-slate-900">Rs. 3,41,920</span>
+                  </div>
+                  <div class="flex items-center justify-between rounded-2xl bg-slate-50 px-4 py-3">
+                    <span class="text-sm font-bold text-slate-600">Netbanking</span>
+                    <span class="text-sm font-black text-slate-900">Rs. 96,340</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+  </div>
+
+  <main>
+    <section class="relative z-10 mx-auto -mt-12 max-w-7xl px-6 lg:px-10">
+      <div class="grid gap-4 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-2xl shadow-slate-200/70 md:grid-cols-4">
+        <div class="rounded-2xl bg-slate-50 p-5">
+          <p class="text-sm font-bold text-slate-500">Trusted by</p>
+          <p class="mt-2 text-2xl font-black">Swiggy</p>
+        </div>
+        <div class="rounded-2xl bg-slate-50 p-5">
+          <p class="text-sm font-bold text-slate-500">Scaling teams</p>
+          <p class="mt-2 text-2xl font-black">Zomato</p>
+        </div>
+        <div class="rounded-2xl bg-slate-50 p-5">
+          <p class="text-sm font-bold text-slate-500">Enterprise</p>
+          <p class="mt-2 text-2xl font-black">IRCTC</p>
+        </div>
+        <div class="rounded-2xl bg-slate-50 p-5">
+          <p class="text-sm font-bold text-slate-500">D2C brands</p>
+          <p class="mt-2 text-2xl font-black">Urban Company</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="payments" class="mx-auto max-w-7xl px-6 py-24 lg:px-10">
+      <div class="max-w-2xl">
+        <p class="section-kicker">Accept Payments</p>
+        <h2 class="mt-3 text-4xl font-black text-slate-900">Everything you need to collect money online</h2>
+        <p class="mt-5 text-lg leading-8 text-slate-600">
+          Launch checkout, payment pages, subscriptions, and invoices with a clean interface and conversion-focused flows.
+        </p>
+      </div>
+
+      <div class="mt-14 grid gap-6 lg:grid-cols-3">
+        <article class="feature-card">
+          <div class="feature-icon bg-sky-100 text-sky-700">
+            <svg viewBox="0 0 24 24" class="h-6 w-6 fill-current"><path d="M3 5.75A2.75 2.75 0 0 1 5.75 3h12.5A2.75 2.75 0 0 1 21 5.75v12.5A2.75 2.75 0 0 1 18.25 21H5.75A2.75 2.75 0 0 1 3 18.25V5.75Zm3.5 1.75a.75.75 0 0 0 0 1.5h11a.75.75 0 0 0 0-1.5h-11Zm0 4a.75.75 0 0 0 0 1.5h4.75a.75.75 0 0 0 0-1.5H6.5Zm0 4a.75.75 0 0 0 0 1.5h7.75a.75.75 0 0 0 0-1.5H6.5Z"/></svg>
+          </div>
+          <h3 class="mt-6 text-2xl font-black">Payment Pages</h3>
+          <p class="mt-3 text-slate-600">Create hosted pages for events, products, donations, and campaigns without writing backend logic.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon bg-indigo-100 text-indigo-700">
+            <svg viewBox="0 0 24 24" class="h-6 w-6 fill-current"><path d="M12 2a5 5 0 0 1 5 5v1h1.25A2.75 2.75 0 0 1 21 10.75v7.5A2.75 2.75 0 0 1 18.25 21H5.75A2.75 2.75 0 0 1 3 18.25v-7.5A2.75 2.75 0 0 1 5.75 8H7V7a5 5 0 0 1 5-5Zm3.5 6V7a3.5 3.5 0 1 0-7 0v1h7Zm-3.5 3.25a1.75 1.75 0 0 0-.75 3.332V16a.75.75 0 0 0 1.5 0v-1.418A1.75 1.75 0 0 0 12 11.25Z"/></svg>
+          </div>
+          <h3 class="mt-6 text-2xl font-black">Smart Checkout</h3>
+          <p class="mt-3 text-slate-600">Offer cards, UPI, wallets, EMI, netbanking, and one-click experiences inside a premium checkout flow.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon bg-emerald-100 text-emerald-700">
+            <svg viewBox="0 0 24 24" class="h-6 w-6 fill-current"><path d="M12 3.5a8.5 8.5 0 1 1-8.485 9h2.01A6.5 6.5 0 1 0 12 5.5V9l4-3.5-4-3.5v1.5Zm-.75 4.75a.75.75 0 0 1 1.5 0v4.19l2.47 1.425a.75.75 0 1 1-.75 1.299l-2.845-1.642a.75.75 0 0 1-.375-.65V8.25Z"/></svg>
+          </div>
+          <h3 class="mt-6 text-2xl font-black">Subscriptions</h3>
+          <p class="mt-3 text-slate-600">Automate recurring billing with retries, reminders, mandate support, and customer self-serve management.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="banking" class="bg-white py-24">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-10">
+        <div class="rounded-[2rem] bg-slate-950 p-8 text-white shadow-2xl shadow-slate-300">
+          <p class="section-kicker text-sky-300">Banking+</p>
+          <h2 class="mt-3 text-4xl font-black">Business banking that feels built for operators</h2>
+          <p class="mt-5 text-lg leading-8 text-slate-300">
+            Manage current accounts, corporate cards, payroll, and vendor payouts with one modern dashboard.
+          </p>
+          <div class="mt-10 space-y-4">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <p class="text-sm font-bold text-slate-300">Corporate Cards</p>
+              <p class="mt-1 text-xl font-black">Real-time spend controls for every team</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <p class="text-sm font-bold text-slate-300">Payouts</p>
+              <p class="mt-1 text-xl font-black">Instant vendor and customer settlements</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <p class="text-sm font-bold text-slate-300">Payroll</p>
+              <p class="mt-1 text-xl font-black">Salary, compliance, and reimbursements in one place</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <article class="info-card md:translate-y-10">
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-lightBlue">Payout API</p>
+            <h3 class="mt-4 text-2xl font-black">Automate vendor payments at scale</h3>
+            <p class="mt-3 text-slate-600">Trigger bank transfers, UPI payouts, and instant refunds using a reliable workflow layer.</p>
+          </article>
+          <article class="info-card">
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-lightBlue">Current Account</p>
+            <h3 class="mt-4 text-2xl font-black">Track cash flow without spreadsheet chaos</h3>
+            <p class="mt-3 text-slate-600">See balances, collections, and outgoing payments from the same operational cockpit.</p>
+          </article>
+          <article class="info-card">
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-lightBlue">Payroll</p>
+            <h3 class="mt-4 text-2xl font-black">Run salaries and compliance faster</h3>
+            <p class="mt-3 text-slate-600">Generate payslips, reimburse employees, and streamline monthly payroll operations.</p>
+          </article>
+          <article class="info-card md:-translate-y-10">
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-lightBlue">Working Capital</p>
+            <h3 class="mt-4 text-2xl font-black">Access funding based on real payment data</h3>
+            <p class="mt-3 text-slate-600">Unlock smart credit and short-term financing once your collections history gets stronger.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="mx-auto max-w-7xl px-6 py-24 lg:px-10">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div class="max-w-2xl">
+          <p class="section-kicker">Why Teams Choose It</p>
+          <h2 class="mt-3 text-4xl font-black">Built for product, finance, and operations teams together</h2>
+        </div>
+        <p class="max-w-xl text-lg leading-8 text-slate-600">
+          This clone focuses on the same visual cues people expect from a fintech landing page: trust, speed, clarity, and dense but digestible product messaging.
+        </p>
+      </div>
+
+      <div class="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+        <article class="feature-card">
+          <h3 class="text-xl font-black">Developer Friendly APIs</h3>
+          <p class="mt-3 text-slate-600">Plug payment, payout, and webhook flows into your app quickly with predictable integration paths.</p>
+        </article>
+        <article class="feature-card">
+          <h3 class="text-xl font-black">Real-Time Insights</h3>
+          <p class="mt-3 text-slate-600">Get transaction visibility, revenue reporting, and operational trends from one dashboard.</p>
+        </article>
+        <article class="feature-card">
+          <h3 class="text-xl font-black">Enterprise Security</h3>
+          <p class="mt-3 text-slate-600">Layered fraud checks, role-based access, and secure settlements keep risk under control.</p>
+        </article>
+        <article class="feature-card">
+          <h3 class="text-xl font-black">Conversion Optimized UX</h3>
+          <p class="mt-3 text-slate-600">Cleaner flows, clear hierarchy, and strong CTAs help merchants reduce drop-offs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="success" class="bg-slate-950 py-24 text-white">
+      <div class="mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <p class="section-kicker text-sky-300">Success Stories</p>
+          <h2 class="mt-3 text-4xl font-black">Businesses grow faster when money movement is effortless</h2>
+        </div>
+
+        <div class="mt-14 grid gap-6 lg:grid-cols-3">
+          <article class="rounded-[1.75rem] border border-white/10 bg-white/5 p-8">
+            <p class="text-lg leading-8 text-slate-300">"The checkout experience feels premium, and our payment success rates improved immediately."</p>
+            <p class="mt-8 text-xl font-black">D2C Apparel Brand</p>
+            <p class="mt-1 text-sm text-slate-400">Scaled festive sales with UPI + card support</p>
+          </article>
+          <article class="rounded-[1.75rem] border border-white/10 bg-white/5 p-8">
+            <p class="text-lg leading-8 text-slate-300">"Settlements and payouts became smoother for our ops team during peak volume days."</p>
+            <p class="mt-8 text-xl font-black">Marketplace Startup</p>
+            <p class="mt-1 text-sm text-slate-400">Automated vendor disbursals across cities</p>
+          </article>
+          <article class="rounded-[1.75rem] border border-white/10 bg-white/5 p-8">
+            <p class="text-lg leading-8 text-slate-300">"We finally had one place to watch collections, refunds, subscriptions, and payroll."</p>
+            <p class="mt-8 text-xl font-black">SaaS Company</p>
+            <p class="mt-1 text-sm text-slate-400">Unified finance operations in one stack</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="mx-auto max-w-7xl px-6 py-24 lg:px-10">
+      <div class="rounded-[2rem] bg-[linear-gradient(135deg,_#0f172a,_#1d4ed8)] p-8 text-white lg:p-12">
+        <div class="grid gap-10 lg:grid-cols-[1fr_0.8fr] lg:items-center">
+          <div>
+            <p class="section-kicker text-sky-300">Ready to Launch</p>
+            <h2 class="mt-3 text-4xl font-black">Start building your own Razorpay-style project</h2>
+            <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-200">
+              This page is fully static and built with Tailwind utility classes, so you can edit sections quickly or connect it to your own backend later.
+            </p>
+          </div>
+          <div class="rounded-[1.75rem] bg-white p-7 text-slate-900 shadow-2xl">
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-lightBlue">Starter Plan</p>
+            <p class="mt-3 text-4xl font-black">0% setup fee</p>
+            <p class="mt-3 text-slate-600">Customize the UI, swap branding, and extend it with real product flows.</p>
+            <button class="mt-8 w-full rounded-full bg-lightBlue px-6 py-4 text-sm font-extrabold text-white transition hover:bg-blue-400">
+              Get Started Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-[1.2fr_0.8fr_0.8fr_0.8fr] lg:px-10">
+      <div>
+        <h3 class="text-2xl font-black text-slate-900">Razorpay Clone</h3>
+        <p class="mt-4 max-w-sm leading-7 text-slate-600">
+          A Tailwind CSS practice project inspired by the visual language of modern fintech landing pages.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-sm font-black uppercase tracking-[0.2em] text-slate-500">Products</h4>
+        <ul class="mt-4 space-y-3 text-slate-700">
+          <li>Payments</li>
+          <li>Payouts</li>
+          <li>Subscriptions</li>
+          <li>Payroll</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-sm font-black uppercase tracking-[0.2em] text-slate-500">Resources</h4>
+        <ul class="mt-4 space-y-3 text-slate-700">
+          <li>Developers</li>
+          <li>API Docs</li>
+          <li>Support</li>
+          <li>Status</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-sm font-black uppercase tracking-[0.2em] text-slate-500">Company</h4>
+        <ul class="mt-4 space-y-3 text-slate-700">
+          <li>About</li>
+          <li>Careers</li>
+          <li>Blog</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
